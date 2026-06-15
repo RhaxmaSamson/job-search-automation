@@ -1,0 +1,11 @@
+FastAPI
+uvicorn
+sqlalchemy
+alembic
+pydantic
+beautifulsoup4
+selenium
+apscheduler
+python-dotenv
+pytest
+httpx
